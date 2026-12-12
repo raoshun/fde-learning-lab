@@ -2,185 +2,275 @@
 
 ## 1. Purpose
 
-This document defines the skills required to become an AI-native Forward Deployed Engineer (FDE).
+This document defines the skills required to become an AI-native Forward Deployed Engineer (FDE), the current proficiency of the learner, and the evidence required to demonstrate progress.
 
-It serves three purposes:
+The goal is not to become a conventional frontend specialist.
 
-1. Define the target capabilities.
-2. Track the user's current proficiency.
-3. Identify learning priorities and evidence of progress.
+The goal is to independently identify user problems, translate them into working solutions, use AI agents effectively, and deliver reliable user-facing PoCs.
 
-The matrix covers technical implementation, product design, AI-assisted engineering, and practical PoC development.
+The learning process is integrated with the development of the Frontend Learning Dashboard.
 
-## 2. Proficiency Levels
+## 2. Proficiency Model
+
+Use the following six levels.
 
 | Level | Name | Description |
 |---:|---|---|
 | 0 | Unfamiliar | Has little or no knowledge of the concept. |
-| 1 | Awareness | Can describe the purpose and basic terminology. |
-| 2 | Understanding | Can explain how it works and interpret examples. |
-| 3 | Assisted Practice | Can implement and modify it with AI assistance. |
-| 4 | Independent | Can design, implement, debug, and validate independently. |
-| 5 | Applied Judgment | Can select appropriate approaches and explain trade-offs in different situations. |
+| 1 | Awareness | Recognizes the concept and can describe its basic purpose. |
+| 2 | Understanding | Can explain the concept and understand examples, but needs assistance to apply it. |
+| 3 | Assisted Practice | Can apply the concept with AI or human guidance and can explain the important decisions. |
+| 4 | Independent | Can independently design, implement, debug, and validate work in familiar situations. |
+| 5 | Applied Judgment | Can evaluate alternatives, handle unfamiliar situations, and make sound trade-offs based on context. |
 
-Important:
+### 2.1 Assessment Types
 
-- Proficiency is not measured by course completion.
-- AI-generated code does not establish independent proficiency.
-- A higher level requires observable evidence.
-- Levels should not be increased automatically.
-- Not all skills need to reach Level 5.
+Track two separate levels.
 
-## 3. Initial Skill Matrix
+**Self-assessed Level**
 
-Initial levels are provisional.
+The level the learner believes they have reached.
 
-`TBD` means that the user's proficiency has not yet been verified.
+**Evidence-based Level**
+
+The highest level supported by observed evidence.
+
+These levels may differ. Neither should overwrite the other.
+
+An AI-generated implementation does not, by itself, demonstrate the learner's independent proficiency.
+
+#### Self-assessed Level Management
+
+The self-assessed level is maintained independently from the evidence-based level.
+
+- The learner may update their self-assessed level at any time.
+- The self-assessed level must reflect the learner's own judgment, not an AI-generated estimate.
+- Changes to the self-assessed level must not automatically change the evidence-based level.
+- Changes to the evidence-based level must not automatically overwrite the self-assessed level.
+- The current self-assessed level and evidence-based level should both be visible in the skill matrix.
+- Assessment History should record changes to either level, including the assessment type, date, and relevant notes.
+
+If the learner has not provided a self-assessment, display `Not assessed` rather than inferring a level.
+
+### 2.2 Evidence Requirements
+
+Evidence may include:
+
+- An implementation written or meaningfully modified by the learner.
+- An explanation of how and why the implementation works.
+- A practical exercise completed by the learner.
+- Independent debugging and problem resolution.
+- A design decision with a reasoned comparison of alternatives.
+- Test results and validation.
+- Feedback from actual users.
+
+Evidence must demonstrate the learner's contribution, not merely the existence of a finished artifact.
+
+## 3. Skill Categories
 
 ### 3.1 Product and FDE Skills
 
-| Skill | Initial Level | Target Level | Priority |
-|---|---:|---:|---|
-| Problem Discovery | TBD | 4 | High |
-| Requirement Definition | TBD | 4 | High |
-| User Story Design | TBD | 4 | High |
-| PoC Scoping | TBD | 5 | High |
-| Technical Communication | TBD | 4 | Medium |
-| User Validation | 0 | 4 | High |
+| Skill | Initial evidence-based level | Self-assessed level | Target | Priority |
+|---|---:|---:|---:|---|
+| Problem Discovery | TBD | Not assessed | 4 | High |
+| Requirement Definition | TBD | Not assessed | 4 | High |
+| PoC Scoping | TBD | Not assessed | 5 | High |
+| User Story Definition | TBD | Not assessed | 4 | High |
+| Stakeholder Communication | TBD | Not assessed | 4 | Medium |
+| Iterative Product Improvement | TBD | Not assessed | 4 | High |
 
 ### 3.2 UI/UX Design
 
-| Skill | Initial Level | Target Level | Priority |
-|---|---:|---:|---|
-| Information Architecture | 0 | 4 | High |
-| User Flow Design | 0 | 4 | High |
-| Wireframing | 0 | 4 | High |
-| Visual Hierarchy | 0 | 3 | High |
-| Typography and Spacing | 0 | 3 | Medium |
-| Interaction Design | 0 | 4 | High |
-| Responsive Design | 0 | 3 | Medium |
-| Accessibility | 0 | 3 | Medium |
-| Usability Evaluation | 0 | 4 | High |
-| Design System Fundamentals | 0 | 3 | Medium |
+The initial evidence-based level for the following foundational UI/UX skills is 0 until assessed through practical work.
 
-### 3.3 Frontend Development
+| Skill | Initial evidence-based level | Self-assessed level | Target | Priority |
+|---|---:|---:|---:|---|
+| Information Architecture | 0 | Not assessed | 4 | High |
+| User Flow Design | 0 | Not assessed | 4 | High |
+| Wireframing | 0 | Not assessed | 3 | High |
+| Visual Hierarchy | 0 | Not assessed | 3 | High |
+| Interaction Design | 0 | Not assessed | 4 | High |
+| Responsive Design | 0 | Not assessed | 3 | Medium |
+| Accessibility Fundamentals | 0 | Not assessed | 3 | Medium |
+| Usability Evaluation | 0 | Not assessed | 4 | High |
 
-| Skill | Initial Level | Target Level | Priority |
-|---|---:|---:|---|
-| HTML | 0 | 3 | High |
-| CSS | 0 | 3 | High |
-| JavaScript | 0 | 3 | High |
-| TypeScript | 0 | 3 | High |
-| React | 0 | 4 | High |
-| Next.js | 0 | 3 | High |
-| Component Design | 0 | 4 | High |
-| State Management | 0 | 3 | High |
-| Form Handling | 0 | 3 | Medium |
-| Responsive Implementation | 0 | 3 | Medium |
-| Browser Debugging | 0 | 3 | High |
+### 3.3 Frontend Engineering
+
+The initial evidence-based level for the following foundational frontend skills is 0 until assessed through practical work.
+
+| Skill | Initial evidence-based level | Self-assessed level | Target | Priority |
+|---|---:|---:|---:|---|
+| HTML | 0 | Not assessed | 3 | High |
+| CSS | 0 | Not assessed | 3 | High |
+| JavaScript | 0 | Not assessed | 3 | High |
+| TypeScript | 0 | Not assessed | 3 | High |
+| React Component Model | 0 | Not assessed | 4 | High |
+| Props and State | 0 | Not assessed | 4 | High |
+| Component Design | 0 | Not assessed | 4 | High |
+| State Management | 0 | Not assessed | 3 | Medium |
+| Routing and Navigation | 0 | Not assessed | 3 | Medium |
+| Browser Debugging | 0 | Not assessed | 4 | High |
+| Responsive Implementation | 0 | Not assessed | 3 | Medium |
+| Frontend Performance Fundamentals | 0 | Not assessed | 2 | Low |
 
 ### 3.4 Backend and Integration
 
-| Skill | Initial Level | Target Level | Priority |
-|---|---:|---:|---|
-| HTTP Fundamentals | TBD | 3 | High |
-| REST API | TBD | 3 | High |
-| JSON Data Handling | TBD | 3 | High |
-| Database Fundamentals | TBD | 3 | Medium |
-| Authentication | TBD | 2 | Medium |
-| Frontend-Backend Integration | 0 | 3 | High |
-| Error Handling | 0 | 3 | High |
+The user's previous development and infrastructure experience should be considered during the initial assessment. Do not assume proficiency levels without evidence.
+
+| Skill | Initial evidence-based level | Self-assessed level | Target | Priority |
+|---|---:|---:|---:|---|
+| HTTP and REST API Concepts | TBD | Not assessed | 4 | High |
+| API Integration | TBD | Not assessed | 4 | High |
+| Data Modeling | TBD | Not assessed | 3 | High |
+| Database Fundamentals | TBD | Not assessed | 3 | Medium |
+| Authentication and Authorization | TBD | Not assessed | 3 | Medium |
+| Error Handling | TBD | Not assessed | 3 | High |
+| Secrets and Configuration Management | TBD | Not assessed | 3 | High |
 
 ### 3.5 Testing and Delivery
 
-| Skill | Initial Level | Target Level | Priority |
-|---|---:|---:|---|
-| Manual Testing | TBD | 4 | High |
-| Unit Testing | 0 | 2 | Medium |
-| Component Testing | 0 | 2 | Medium |
-| E2E Testing | 0 | 3 | High |
-| Playwright | 0 | 3 | High |
-| Git | TBD | 4 | High |
-| CI/CD | TBD | 2 | Medium |
-| Deployment | 0 | 3 | High |
+| Skill | Initial evidence-based level | Self-assessed level | Target | Priority |
+|---|---:|---:|---:|---|
+| Manual Testing | TBD | Not assessed | 4 | High |
+| Test Case Design | TBD | Not assessed | 3 | High |
+| Unit and Component Testing | TBD | Not assessed | 2 | Medium |
+| Browser-based E2E Testing | TBD | Not assessed | 3 | High |
+| Build and Deployment | TBD | Not assessed | 3 | High |
+| Git-based Workflow | TBD | Not assessed | 4 | High |
+| Troubleshooting | TBD | Not assessed | 4 | High |
 
 ### 3.6 AI-Native Engineering
 
-| Skill | Initial Level | Target Level | Priority |
-|---|---:|---:|---|
-| Prompt Design | TBD | 4 | High |
-| GitHub Copilot Usage | TBD | 4 | High |
-| AI-Assisted Coding | TBD | 4 | High |
-| Code Review with AI | 0 | 4 | High |
-| Agent Task Decomposition | TBD | 4 | High |
-| AI Output Verification | 0 | 4 | High |
-| Agent Workflow Design | TBD | 4 | High |
+| Skill | Initial evidence-based level | Self-assessed level | Target | Priority |
+|---|---:|---:|---:|---|
+| AI-assisted Requirement Analysis | TBD | Not assessed | 4 | High |
+| Prompt and Context Design | TBD | Not assessed | 4 | High |
+| AI-assisted Implementation | TBD | Not assessed | 4 | High |
+| Code Review of AI Output | TBD | Not assessed | 4 | High |
+| AI Agent Workflow Design | TBD | Not assessed | 4 | High |
+| Tool and API Integration | TBD | Not assessed | 4 | High |
+| Agent Safety and Permission Design | TBD | Not assessed | 4 | High |
+| Verification of AI-generated Work | TBD | Not assessed | 4 | High |
 
-## 4. Assessment Evidence
+## 4. Assessment Method
 
-Each skill assessment should be associated with concrete evidence.
+Assess skills through practical evidence rather than self-report alone.
 
-Examples:
+### 4.1 Assessment Workflow
 
-| Skill | Acceptable Evidence |
-|---|---|
-| HTML | Can create and explain a semantic form. |
-| CSS | Can implement a responsive layout and explain the layout rules. |
-| JavaScript | Can explain and modify event handling and asynchronous operations. |
-| React | Can create a component and explain Props and State. |
-| UI Design | Can justify information hierarchy and user flows. |
-| User Validation | Can conduct a usability test and identify improvements. |
-| AI-Assisted Coding | Can decompose a task and evaluate generated code. |
-| Testing | Can write and execute meaningful test scenarios. |
+1. Select a skill.
+2. Review the target proficiency definition.
+3. Select a task appropriate to the target level.
+4. Let the learner attempt the task.
+5. Observe the learner's implementation, explanation, and decisions.
+6. Identify demonstrated abilities and remaining gaps.
+7. Propose an evidence-based level.
+8. Obtain the learner's confirmation before updating the recorded assessment.
 
-Evidence should reference relevant implementation files, commits, test results, design artifacts, or learning reflections whenever possible.
+### 4.2 Example Assessment Tasks
 
-## 5. Assessment Workflow
+| Skill | Example task | Evidence of proficiency |
+|---|---|---|
+| Information Architecture | Organize dashboard information into pages and navigation | Can explain grouping and navigation choices |
+| User Flow Design | Draw the flow for recording a learning activity | Can identify normal and exceptional paths |
+| Wireframing | Create a low-fidelity dashboard layout | Can explain layout and information priority |
+| HTML | Build a semantic page structure | Uses appropriate elements and explains their purpose |
+| CSS | Implement a responsive card layout | Can explain layout rules and troubleshoot styling |
+| JavaScript | Transform a list of learning records | Understands variables, functions, arrays, and object operations |
+| TypeScript | Define types for a Skill entity | Can explain type safety and identify inappropriate types |
+| React Component Model | Create a reusable SkillCard | Can explain component boundaries and rendering |
+| Props and State | Add a configurable property and interactive state | Can distinguish parent-provided data from local state |
+| Component Design | Split a dashboard into appropriate components | Can justify component responsibilities |
+| State Management | Decide where learning-goal state should live | Can explain state ownership and data flow |
+| Browser Debugging | Diagnose a blank page using browser tools | Can reproduce, inspect evidence, and isolate the cause |
+| API Integration | Display data from a sample API | Handles response, loading, and error states |
+| Data Modeling | Design entities for goals and journal entries | Can explain relationships and constraints |
+| Manual Testing | Test a goal creation workflow | Covers normal, empty, and invalid cases |
+| E2E Testing | Automate a core dashboard workflow | Can explain what the test verifies and its limitations |
+| AI-assisted Implementation | Ask an agent to implement a feature | Provides sufficient context and evaluates the output |
+| Code Review of AI Output | Review an AI-generated component | Identifies defects, risks, and unnecessary complexity |
+| Agent Safety | Define permissions for an agent workflow | Can explain boundaries and approval requirements |
 
-1. Identify a skill to assess.
-2. Define a practical assessment task.
-3. Complete the task.
-4. Explain the implementation and decisions.
-5. Evaluate the result against the proficiency criteria.
-6. Record evidence.
-7. Propose a proficiency level.
-8. Obtain user confirmation.
-9. Update this matrix.
+These examples are starting points, not a complete test bank. Add more targeted tasks as the curriculum progresses.
+
+## 5. Current Learning Priorities
+
+Use the following default sequence for foundational frontend learning:
+
+1. UI/UX fundamentals: Information Architecture, User Flow, and Wireframing.
+2. HTML and CSS fundamentals.
+3. JavaScript fundamentals.
+4. TypeScript fundamentals.
+5. React component model, Props, and State.
+6. Component design and state management.
+7. Routing, API integration, and persistence.
+8. Testing, debugging, and delivery.
+
+This sequence is a learning recommendation, not a mandatory restriction on product development.
+
+If product delivery requires a technology before the learner has completed its foundational lessons, use Guided or Collaborative mode by default. If the user explicitly selects Delegated mode, proceed accordingly and keep project progress separate from learning progress.
 
 ## 6. Assessment History
 
-Maintain a history of meaningful changes.
+Record meaningful assessment changes in this format.
 
-| Date | Skill | Previous Level | New Level | Evidence |
-|---|---|---:|---:|---|
-| TBD | TBD | TBD | TBD | TBD |
+| Date | Skill | Assessment type | Previous level | New level | Evidence | Notes |
+|---|---|---|---:|---:|---|---|
+| YYYY-MM-DD | Example skill | Evidence-based | 0 | 1 | Explanation and exercise | Confirmed by learner |
 
-## 7. Current Learning Priorities
+Assessment types:
 
-Initial priorities:
+- Self-assessed
+- Evidence-based
+- Reassessment
 
-1. UI/UX fundamentals.
-2. HTML and CSS fundamentals.
-3. JavaScript fundamentals.
-4. React component model.
-5. AI-assisted frontend implementation.
-6. Browser-based validation.
+Do not record an AI-generated implementation as independent evidence unless the learner's own contribution and understanding were also demonstrated.
 
-These priorities should be adjusted based on actual learning progress and project requirements.
+## 7. Learning Progress Records
 
-## 8. Graduation Criteria
+The skill matrix tracks proficiency. Learning activity records track what happened during learning.
 
-The user is ready to independently lead a small frontend PoC when they can:
+When a learning progress file is introduced, use the following structure for each meaningful session:
 
-- Translate a user problem into product requirements.
-- Create and explain a basic information architecture.
-- Design user flows and wireframes.
-- Understand the frontend component structure.
-- Direct an AI agent to implement features.
-- Review and modify generated code.
-- Identify and resolve common UI issues.
-- Conduct basic automated and manual tests.
-- Deploy a working application.
-- Collect feedback and prioritize improvements.
+- Date
+- Related skill
+- Learning objective
+- Activity or exercise
+- What the learner accomplished
+- What the learner can explain independently
+- What remains unclear
+- Evidence or related artifact
+- Next action
 
-Graduation is based on demonstrated capability, not completion of a fixed curriculum.
+Reflections should focus on meaningful learning events, not every individual interaction.
+
+Do not create or update `docs/learning/progress.md` or `docs/learning/reflections/` until those files are needed or their creation is included in the agreed scope.
+
+## 8. Completion Criteria
+
+The learner is approaching the intended AI-native FDE capability when they can:
+
+- Discover and clarify a user problem.
+- Convert the problem into actionable requirements.
+- Design information architecture and user flows.
+- Produce and evaluate wireframes.
+- Understand the frontend architecture used in the project.
+- Direct AI agents with sufficient context and constraints.
+- Review and correct AI-generated code.
+- Integrate APIs and data sources.
+- Diagnose and resolve common UI and integration problems.
+- Define and execute meaningful tests.
+- Deliver a working PoC.
+- Collect user feedback and improve the solution.
+- Explain important technical and product decisions.
+
+Completion should be evaluated across multiple skills and practical projects, not by one aggregate score.
+
+## 9. Assessment Principles
+
+- The learner may disagree with an evidence-based assessment.
+- Self-assessed and evidence-based levels must remain distinguishable.
+- A higher self-assessed level does not automatically change the evidence-based level.
+- Insufficient evidence means the evidence-based level remains unchanged, not that the learner's self-assessment is invalid.
+- Assessment criteria should be appropriate to the skill and target level.
+- Reassessments should consider new evidence rather than simply repeat previous judgments.

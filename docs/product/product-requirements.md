@@ -2,416 +2,537 @@
 
 ## 1. Product Overview
 
-### Product Name
+### 1.1 Product Name
 
 Frontend Learning Dashboard
 
-### Purpose
+### 1.2 Purpose
 
-A personal learning management application that visualizes the user's progress in acquiring frontend development skills.
+Frontend Learning Dashboard is a personal application for managing and visualizing the user's journey toward becoming an AI-native Forward Deployed Engineer (FDE).
 
-The application supports the user's journey toward becoming an AI-native Forward Deployed Engineer (FDE).
+The application supports two distinct but related objectives:
 
-It is both:
+1. Tracking the development of the product itself.
+2. Tracking the user's learning activities and demonstrated proficiency.
 
-- A practical product developed through AI-assisted engineering.
-- A tool used to manage and evaluate the user's own learning.
+The application must not treat product completion as proof of user proficiency.
 
-### Primary User
+### 1.3 Target User
 
-The initial product is designed for a single user:
+The initial target user is a single learner who:
 
-A learner with no prior frontend implementation experience who wants to acquire practical frontend development and UI/UX design skills through AI-assisted development.
+- Has software development and infrastructure experience.
+- Has limited practical frontend implementation experience.
+- Uses AI coding agents to accelerate development.
+- Wants to learn UI/UX and frontend engineering through practical product development.
+- Needs to understand what they can do independently and where they still need assistance.
 
-### Product Vision
-
-Help the learner understand what they have learned, what they can actually do, and what they should learn next.
+The initial product is single-user and does not require multi-user collaboration.
 
 ## 2. Product Goals
 
-The product should:
+The application should enable the user to:
 
-1. Visualize current skill proficiency.
-2. Track learning objectives and milestones.
-3. Record learning activities and reflections.
-4. Connect practical implementation work with skill development.
-5. Make learning gaps and next actions visible.
-6. Encourage evidence-based self-assessment.
+1. Understand current learning progress at a glance.
+2. Identify skills that need improvement.
+3. Define and manage learning goals.
+4. Record learning activities and reflections.
+5. Associate practical evidence with skills.
+6. Distinguish self-assessed proficiency from evidence-based proficiency.
+7. Understand progress over time and decide what to learn next.
 
-## 3. Non-Goals
+## 3. Non-goals
 
-The MVP will not attempt to:
+The MVP does not aim to provide:
 
-- Become a general-purpose LMS.
-- Provide a full online course platform.
-- Automatically evaluate all skills using AI.
-- Integrate with external learning platforms.
-- Provide multi-user collaboration.
-- Implement complex authentication and authorization.
-- Automatically collect every coding activity from GitHub.
-- Replace GitHub Copilot as the primary learning assistant.
+- A full Learning Management System (LMS).
+- Online courses or course hosting.
+- Automatic evaluation of all user skills by AI.
+- Integration with every external learning platform.
+- Multi-user collaboration.
+- Complex authentication or role management.
+- Automatic GitHub or GitLab activity collection.
+- Replacement of GitHub Copilot or other AI coding agents.
+- A complete project management system.
+- Automated certification of professional competency.
 
-These features may be reconsidered after the MVP is validated.
+These may be considered in future versions if they support the product goals.
 
-## 4. Core User Scenarios
+## 4. Primary User Scenarios
 
-### Scenario 1: Check Learning Status
+### 4.1 Review Learning Status
 
-As a learner, I want to see my current learning status so that I can understand my progress at a glance.
+The user opens the dashboard and wants to understand:
 
-Expected experience:
+- Overall learning activity.
+- Current learning priorities.
+- Skills requiring attention.
+- Active goals.
+- Recent learning activity.
+- Recommended next actions.
 
-- Open the dashboard.
-- See overall progress.
-- Identify current learning phase.
-- See skills that need attention.
-- Understand the next recommended action.
+### 4.2 Review Skill Proficiency
 
-### Scenario 2: Review Skill Proficiency
+The user selects a skill and wants to understand:
 
-As a learner, I want to see my proficiency in individual skills so that I can identify strengths and weaknesses.
+- What the skill means.
+- Current self-assessed proficiency.
+- Current evidence-based proficiency.
+- Target proficiency.
+- Assessment history.
+- Evidence supporting the current level.
+- Remaining gaps.
 
-Expected experience:
+### 4.3 Manage Learning Goals
 
-- Open the skill matrix.
-- Select a skill.
-- View its current proficiency level.
-- Review assessment evidence.
-- Understand the next proficiency milestone.
+The user creates, updates, completes, and archives learning goals.
 
-### Scenario 3: Manage Learning Goals
+Each goal should have a clear outcome and, where useful, a target date and related skills.
 
-As a learner, I want to manage learning goals and milestones so that I can maintain a clear direction.
+### 4.4 Record Learning Activities
 
-Expected experience:
+The user records what they studied or implemented, what they learned, what remains unclear, and what they intend to do next.
 
-- View current goals.
-- Review learning tasks.
-- Mark completed tasks.
-- Identify upcoming milestones.
+### 4.5 Review Assessment Evidence
 
-### Scenario 4: Record Learning Activities
+The user associates practical work, explanations, tests, and other evidence with a skill.
 
-As a learner, I want to record what I learned and what I struggled with so that I can review my development over time.
+The user can review why a particular evidence-based proficiency level was proposed.
 
-Expected experience:
-
-- Create a learning entry.
-- Record the topic and date.
-- Describe what was understood.
-- Record unresolved questions.
-- Link related implementation work.
-- Define the next action.
-
-### Scenario 5: Review Learning Evidence
-
-As a learner, I want to associate practical results with my skill assessments so that I can distinguish actual proficiency from familiarity with a concept.
-
-Expected experience:
-
-- Open a skill.
-- Review its assessment history.
-- Inspect related evidence.
-- Understand why the current level was assigned.
-
-## 5. MVP Functional Requirements
+## 5. Functional Requirements
 
 ### FR-01: Learning Overview
 
-Display:
+The application shall provide a dashboard summarizing the learner's current status.
 
-- Current learning phase.
-- Total registered learning goals.
-- Completed learning goals.
-- Skill proficiency summary.
+The dashboard should include:
+
+- Active learning goals.
+- Current learning priorities.
+- Skill proficiency overview.
 - Recent learning activities.
-- Recommended next action.
+- Recent assessment updates.
+- Suggested next actions, where available.
+
+The dashboard should prioritize information that helps the user decide what to do next.
 
 ### FR-02: Skill Matrix
 
-Display skills grouped by category.
+The application shall provide a list of skills grouped by category.
 
-Initial categories:
+Each skill shall support:
 
-- Product and FDE Skills
-- UI/UX Design
-- Frontend Development
-- Backend and Integration
-- Testing and Delivery
-- AI-Native Engineering
-
-Each skill must contain:
-
-- Skill name.
-- Current proficiency level.
-- Target proficiency level.
+- Name.
+- Description.
+- Category.
 - Priority.
+- Self-assessed proficiency level.
+- Evidence-based proficiency level.
+- Target proficiency level.
 - Assessment status.
-- Evidence references.
 
-Users must be able to view skill details.
+The user shall be able to open a skill detail view.
+
+The skill detail view should include:
+
+- Proficiency definitions.
+- Current levels.
+- Assessment history.
+- Related learning goals.
+- Related evidence.
+- Remaining learning gaps.
+
+The application shall not automatically increase evidence-based proficiency merely because AI-generated code exists.
 
 ### FR-03: Learning Goals
 
-Users must be able to:
+The application shall allow the user to:
 
-- Create learning goals.
-- Edit learning goals.
-- View goal status.
-- Mark goals as completed.
-- Associate goals with skills.
+- Create a learning goal.
+- View active goals.
+- Edit a goal.
+- Change its status.
+- Complete or archive a goal.
+- Associate a goal with one or more skills.
 
-Each goal should contain:
+A learning goal should support:
 
 - Title.
 - Description.
 - Related skills.
 - Status.
-- Target date (optional).
-- Completion criteria.
+- Priority.
+- Optional target date.
+- Creation and update timestamps.
 
 ### FR-04: Learning Journal
 
-Users must be able to:
+The application shall allow the user to record meaningful learning activities.
 
-- Create learning entries.
-- Edit entries.
-- View previous entries.
-- Associate entries with skills and goals.
-
-Each entry should contain:
+A journal entry should support:
 
 - Date.
-- Learning topic.
-- Activities performed.
-- What was understood.
-- Questions or difficulties.
-- Next actions.
-- Related artifacts (optional).
+- Title.
+- Description or activity summary.
+- Related skills.
+- What was learned.
+- What remains unclear.
+- Next action.
+- Related evidence.
+
+The user shall be able to create, view, edit, and delete journal entries.
 
 ### FR-05: Assessment Evidence
 
-Users must be able to record evidence associated with a skill.
+The application shall allow the user to associate evidence with a skill.
 
-Evidence types:
+Evidence may include:
 
-- Code implementation.
-- Git commit or pull request.
-- Design artifact.
-- Test result.
-- Practical exercise.
-- Written explanation.
+- Code or implementation references.
+- Design artifacts.
+- Test results.
+- Practical exercises.
+- Explanations of technical decisions.
 - User feedback.
+- Other relevant artifacts.
 
-An evidence record should contain:
+An evidence record should support:
 
 - Title.
 - Description.
 - Evidence type.
-- Reference or URL (optional).
-- Date.
 - Related skill.
+- Related learning goal, where applicable.
+- Reference or location.
+- Date.
+- Assessment notes.
+
+The application shall distinguish evidence from an assessment conclusion.
 
 ### FR-06: Progress Visualization
 
-Provide simple visualizations:
+The application shall visualize meaningful learning progress.
 
-- Overall skill proficiency.
-- Skill distribution by category.
-- Learning goal completion.
-- Learning activity history.
+Potential visualizations include:
 
-Avoid visualizations that look impressive but do not help the user make decisions.
+- Proficiency by skill.
+- Self-assessed versus evidence-based proficiency.
+- Progress toward target levels.
+- Learning activity over time.
+- Goal completion.
+
+Visualizations should help the user understand progress or make decisions.
+
+Avoid charts that look impressive but do not provide useful information.
 
 ## 6. User Interface Requirements
 
-The interface should prioritize clarity, usability, and information hierarchy.
+### 6.1 Main Navigation
 
-### Main Navigation
+The application should provide the following main navigation:
 
-Initial navigation:
+- Dashboard
+- Skills
+- Learning Goals
+- Learning Journal
 
-1. Dashboard
-2. Skills
-3. Learning Goals
-4. Learning Journal
+Assessment evidence may be accessed through skill details or related learning records.
 
-### Dashboard Layout
+The navigation structure may be revised if usability testing demonstrates a better approach.
+
+### 6.2 Dashboard Layout
 
 The dashboard should prioritize:
 
 1. Current learning status.
-2. Skill proficiency.
-3. Current goals.
+2. Skills requiring attention.
+3. Active goals.
 4. Recent learning activity.
-5. Recommended next action.
+5. Next recommended action.
 
-### Interaction Principles
+The exact layout should be established through information architecture and wireframing before implementation.
 
-- Important information should be visible without excessive navigation.
-- Forms should be simple and easy to complete.
-- Empty states should explain what the user can do next.
-- Loading and error states should be considered.
-- Destructive actions should require confirmation.
-- The interface should work on desktop and mobile.
-- Charts should include understandable labels and values.
+### 6.3 Interaction Design
 
-### Design Direction
+The application should provide:
 
-The initial design should be:
+- Clear navigation and page titles.
+- Consistent actions for creating and editing records.
+- Visible feedback after successful operations.
+- Useful validation messages.
+- Confirmation before destructive actions.
+- Clear loading, empty, error, and success states.
+- Understandable distinctions between self-assessment and evidence-based assessment.
 
-- Clean and professional.
-- Information-dense but not overwhelming.
-- Suitable for a technical learning dashboard.
-- Consistent in spacing, typography, and visual hierarchy.
-- Accessible and responsive.
+### 6.4 Visual Design
 
-Specific colors and visual styles should be decided during the UI design phase.
+The visual design should prioritize:
 
-## 7. Data Requirements
+- Readability.
+- Clear information hierarchy.
+- Consistent spacing and typography.
+- Understandable status indicators.
+- Appropriate use of charts and visual emphasis.
+- Responsive layouts.
 
-The MVP should support the following logical entities:
+Avoid unnecessary decorative elements and excessive visual complexity.
 
-### Skill
+### 6.5 Accessibility
+
+Target WCAG 2.2 Level AA.
+
+At minimum, consider:
+
+- Keyboard navigation.
+- Visible focus indicators.
+- Semantic HTML.
+- Accessible names and labels.
+- Sufficient text and interface contrast.
+- Form error identification.
+- Screen-reader-friendly structure.
+- Responsive content and controls.
+
+Accessibility should be considered during design and implementation, not added only at the end.
+
+## 7. Logical Data Model
+
+The MVP should support the following logical entities.
+
+### 7.1 Skill
+
+Represents a capability the user wants to develop.
+
+Potential attributes:
 
 - id
 - name
-- category
 - description
-- current_level
-- target_level
+- category
 - priority
-- assessment_status
+- self_assessed_level
+- evidence_based_level
+- target_level
+- created_at
+- updated_at
 
-### LearningGoal
+### 7.2 LearningGoal
+
+Represents a learning objective.
+
+Potential attributes:
 
 - id
 - title
 - description
 - status
+- priority
 - target_date
-- completion_criteria
+- created_at
+- updated_at
 
-### LearningJournal
+A goal may be associated with multiple skills.
+
+### 7.3 LearningJournal
+
+Represents a meaningful learning activity or reflection.
+
+Potential attributes:
 
 - id
-- date
-- topic
-- activities
-- understanding
-- difficulties
-- next_actions
+- title
+- activity_date
+- description
+- learned
+- unresolved_questions
+- next_action
+- created_at
+- updated_at
 
-### Evidence
+### 7.4 Evidence
+
+Represents an artifact or observation supporting a skill assessment.
+
+Potential attributes:
 
 - id
 - title
 - description
-- type
+- evidence_type
 - reference
+- evidence_date
+- assessment_notes
 - created_at
 
-### Relationships
+### 7.5 AssessmentHistory
 
-- A skill can have multiple learning goals.
-- A skill can have multiple evidence records.
-- A learning journal entry can reference multiple skills.
-- A learning goal can reference multiple skills.
-- An evidence record can be associated with one or more assessments.
+Represents a proficiency assessment event.
 
-The detailed database schema will be defined separately in `docs/architecture/data-model.md`.
+Potential attributes:
 
-## 8. Assessment and Trust
+- id
+- skill_id
+- assessment_type
+- previous_level
+- proposed_level
+- confirmed_level
+- evidence_summary
+- assessment_date
+- notes
 
-Skill proficiency must not be automatically increased merely because a feature was implemented by an AI agent.
+### 7.6 Data Model Design Principles
 
-The application should distinguish:
+- Keep self-assessed and evidence-based proficiency separate.
+- Keep evidence records separate from assessment history.
+- Avoid duplicating data unnecessarily.
+- Use stable identifiers for relationships.
+- Keep the initial model simple enough for the MVP.
+- Finalize the physical schema in an architecture document or ADR when the persistence approach is selected.
 
-- Self-assessed proficiency.
-- AI-proposed assessment.
-- Confirmed proficiency.
-- Evidence supporting the assessment.
+The logical model above is a requirements-level model, not a finalized database schema.
 
-The learner retains final authority over proficiency updates.
+## 8. Data Integrity and Assessment Trust
+
+The learner retains authority over their self-assessment and learning goals.
+
+The application must:
+
+- Preserve self-assessed and evidence-based levels separately.
+- Avoid automatic proficiency increases based only on AI-generated artifacts.
+- Make the basis of an evidence-based assessment visible.
+- Preserve assessment history when levels change.
+- Avoid silently deleting associated learning or assessment records.
+- Provide appropriate confirmation for destructive operations.
+
+If an evidence-based assessment is updated, the application should preserve the previous assessment in its history.
 
 ## 9. MVP Acceptance Criteria
 
-The MVP is considered functionally complete when:
+The MVP is acceptable when the following core capabilities work.
 
-1. The dashboard displays the current learning status.
-2. The skill matrix displays all initial skill categories.
-3. Skill details can be viewed.
-4. Learning goals can be created, edited, and completed.
-5. Learning journal entries can be created and reviewed.
-6. Evidence can be associated with skills.
-7. Progress visualizations reflect the stored data.
-8. Data remains available after refreshing the application.
-9. The interface works on desktop and mobile.
-10. Core user flows pass manual and automated browser tests.
+1. The user can open a dashboard and understand the current learning status.
+2. The user can view skills grouped by category.
+3. The user can view the details and proficiency of an individual skill.
+4. The user can distinguish self-assessed and evidence-based proficiency.
+5. The user can create, edit, complete, and archive learning goals.
+6. The user can create, view, edit, and delete journal entries.
+7. The user can associate evidence with skills.
+8. The user can review assessment history.
+9. Data remains available after the application is reloaded, once persistence is implemented.
+10. Core screens and workflows are usable on desktop and mobile layouts.
+11. Core user workflows have been manually verified.
+12. Appropriate automated tests exist for the implemented scope and risk.
+
+Acceptance criteria may be changed by the Product Owner.
+
+When an acceptance criterion is deferred or removed:
+- Identify the affected criterion.
+- Explain the resulting limitation or risk.
+- Record the decision where appropriate.
+- Do not claim the original criterion has been satisfied.
+
+A test that has not been executed must not be reported as passed.
 
 ## 10. Development Strategy
 
-Implement the product incrementally.
+Develop the product incrementally.
 
-### MVP-0: UI Prototype
+### MVP-0: Static UI Prototype
 
-- Establish the application structure.
-- Implement navigation.
-- Create a static dashboard.
-- Implement representative skill cards and charts.
-- Validate layout and information hierarchy.
+Purpose:
+- Learn information architecture and basic UI design.
+- Explore the visual hierarchy.
+- Validate the main navigation and page structure.
+
+Expected capabilities:
+- Static dashboard.
+- Static skill overview.
+- Basic responsive layout.
+- Representative sample data.
+
+Persistence and complex interactions are not required at this stage.
 
 ### MVP-1: Interactive Dashboard
 
-- Add interactive skill details.
-- Implement learning goal management.
-- Implement learning journal forms.
-- Introduce basic application state.
+Purpose:
+- Introduce frontend state and interaction.
+- Understand React components, Props, and State.
 
-### MVP-2: Persistent Data
+Expected capabilities:
+- Interactive navigation.
+- Skill details.
+- Learning goal operations.
+- Journal entry operations.
+- Basic progress visualization.
 
-- Introduce data persistence.
-- Implement evidence management.
-- Connect visualizations to actual data.
-- Handle empty and error states.
+Data may remain in browser memory or another explicitly selected temporary mechanism at this stage.
+
+### MVP-2: Data Persistence
+
+Purpose:
+- Understand data modeling and persistence.
+
+Expected capabilities:
+- Persistent storage.
+- Data validation.
+- Reliable create, read, update, and delete operations.
+- Appropriate error handling.
+
+The storage approach must be selected through a documented technical decision.
 
 ### MVP-3: Quality and Delivery
 
-- Add automated browser tests.
-- Improve accessibility and responsive behavior.
-- Conduct usability testing.
-- Deploy the application.
+Purpose:
+- Improve reliability and delivery skills.
 
-## 11. Success Metrics
+Expected capabilities:
+- Core workflow testing.
+- Accessibility review.
+- Responsive behavior review.
+- Error and edge-case handling.
+- Build and deployment process.
+- User feedback and improvement.
 
-Evaluate the product using:
+The stages describe development intent, not an inflexible release sequence. The Product Owner may revise scope and priorities.
 
-### Product Metrics
+## 11. Product and Learning Metrics
 
-- Can the user understand their learning status within a short interaction?
-- Can the user identify the next learning action?
-- Can the user record a learning activity without friction?
-- Can the user find evidence supporting a skill assessment?
+Track product progress separately from learning progress.
 
-### Learning Metrics
+### 11.1 Product Metrics
 
-- Can the user explain the implemented features?
-- Can the user independently modify existing components?
-- Can the user identify and fix common frontend issues?
-- Can the user make and explain basic UI/UX decisions?
-- Can the user complete a PoC development cycle with AI assistance?
+Examples:
 
-Product completion and learning achievement must be evaluated separately.
+- Completion of agreed MVP capabilities.
+- Successful completion of core workflows.
+- Number and severity of known defects.
+- Manual and automated verification results.
+- Usability feedback.
+- Reliability of data persistence.
 
-## 12. Future Considerations
+### 11.2 Learning Metrics
 
-Potential future capabilities:
+Examples:
+
+- Proficiency changes supported by evidence.
+- Skills practiced through actual implementation.
+- Ability to explain technical decisions.
+- Ability to modify AI-generated code independently.
+- Ability to diagnose and resolve defects.
+- Ability to design and evaluate UI flows.
+- Ability to direct and review AI agents effectively.
+
+Do not use the number of generated lines of code, completed AI tasks, or finished features as direct measures of the learner's proficiency.
+
+## 12. Future Enhancements
+
+Potential future enhancements include:
 
 - AI-assisted learning recommendations.
-- GitHub integration for implementation evidence.
-- Learning analytics and trend visualization.
-- Automated assessment exercises.
-- AI-generated learning plans.
-- Integration with GitHub Copilot workflows.
+- Practical assessment exercises.
+- GitHub or GitLab evidence integration.
+- Learning analytics.
+- Automated collection of selected project activity.
+- AI-assisted reflection and review.
+- Integration with the user's development workflow.
 
-These capabilities are outside the initial MVP scope and require separate evaluation.
+These features are outside the initial MVP unless explicitly added to the agreed scope.
